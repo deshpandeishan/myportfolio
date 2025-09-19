@@ -23,7 +23,7 @@ I am **Ishan Deshpande**, a Computer Science undergraduate passionate about **pr
 ## Projects
 Here are some highlights of my work:  
 1. **ToolBuddy** – A multi-tool platform offering text-to-speech, video/audio downloads, file conversion, compression, and developer APIs.  
-2. **Encryption Tool** – Encrypts input data and generates an encryption key.  
+2. **Encryption Tool** – Tools that can encrypt data.  
 3. **CollabWorks** – A platform connecting non-tech individuals with tech professionals for project collaboration.  
 
 Explore all projects on my portfolio: [deshpandeishan.com](https://deshpandeishan.com)
@@ -31,9 +31,9 @@ Explore all projects on my portfolio: [deshpandeishan.com](https://deshpandeisha
 ---
 
 ## Contact
-- **Email:** deshpandeishan75@gmail.com  
-- **LinkedIn:** [linkedin.com/in/ishan-deshpande](https://www.linkedin.com/in/ishan-deshpande)  
-- **Twitter:** [@ishandeshpande](https://twitter.com/ishandeshpande)  
+- **Email:** ishandeshpande138@gmail.com  
+- **LinkedIn:** [linkedin.com/in/ishan-deshpande]([https://www.linkedin.com/in/ishan-deshpande](https://www.linkedin.com/in/ishandeshpande-developer/))  
+- **Twitter:** [@deshpandeishan_](https://twitter.com/deshpandeishan_)  
 
 Feel free to reach out for collaborations, freelance opportunities, or just to say hi!  
 
